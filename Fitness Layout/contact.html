@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Website</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    * {
+      font-family: 'Open Sans', sans-serif;
+    }
+    body{
+        background-color:rgb(236, 240, 242);
+    }
+
+   
+    .navbar {
+      background-color:rgb(223, 234, 238);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .navbar-brand img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+    }
+
+    .nav-link {
+      font-weight: 500;
+      color: #000 !important;
+    }
+
+    .nav-link.active {
+      color: #ff3b3b !important;
+    }
+
+    .search-box input {
+      border-radius: 25px;
+      padding: 8px 20px;
+      border: 1px solid #ccc;
+      width: 220px;
+    }
+
+    .icons i {
+      font-size: 1.2rem;
+      margin-left: 15px;
+      cursor: pointer;
+    }
+     .modal-header {
+      background-color: #fff;
+      color:black;
+    }
+
+    .profile-pic {
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-left: 15px;
+      border: 2px solid #555;
+      cursor: pointer;
+    }
+
+     .dropdown-menu {
+      border-radius: 10px;
+      padding: 10px 0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .dropdown-header {
+      font-weight: 700;
+      font-size: 1rem;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 8px;
+      margin-bottom: 8px;
+      text-align: left;
+    }
+
+    .dropdown-item {
+      font-weight: 500;
+      padding: 8px 15px;
+    }
+
+   
+ .footer {
+  font-family: 'Open Sans', sans-serif;
+}
+
+.footer a {
+  text-decoration: none;
+  color: #000;
+}
+
+ .contact-section {
+      padding: 60px 0;
+    }
+
+    .image img {
+      width: 100px;
+      height: 60px;
+      margin-bottom: 10px;
+      
+    }
+
+    .address h5, .follow h5 {
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .social-icons i {
+      font-size: 1.8rem;
+      margin-right: 15px;
+      color: #e63946;
+      transition: transform 0.3s ease, color 0.3s ease;
+      cursor: pointer;
+    }
+
+    .social-icons i:hover {
+      transform: scale(1.2);
+      color: #c1121f;
+    }
+
+    .support-section {
+      padding: 30px 0;
+    }
+
+    .support-section p {
+      font-size: 1rem;
+      margin-bottom: 10px;
+    }
+
+    .message {
+     
+      margin-top: 30px;
+    }
+
+    .message h5 {
+      font-weight: 700;
+      color: #111;
+    }
+
+    .message p {
+      font-size: 1.2rem;
+    }
+
+    .contact-image img {
+      width: 100%;
+      border-radius: 10px;
+      margin: 20px 0;
+    }
+
+
+  </style>
+</head>
+<body>
+
+  
+  <nav class="navbar navbar-expand-lg px-4">
+    <a class="navbar-brand" href="#">
+      <img src="images/Gympossible _ Snapchat 1.png" alt="Logo">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link active" href="home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="programs.html">Programs</a></li>
+        <li class="nav-item"><a class="nav-link" href="track.html">Tracking</a></li>
+        <li class="nav-item"><a class="nav-link" href="subscription.html">Subscriptions</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blogs</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact us</a></li>
+      </ul>
+    </div>
+
+    <div class="d-flex align-items-center">
+      <div class="search-box me-3">
+        <input type="text" placeholder="weight loss program">
+      </div>
+
+ <div class="dropdown">
+          <img src="images/Photo by Joey Nicotra.png" class="profile-pic dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+          <ul class="dropdown-menu dropdown-menu-end mt-2">
+            <li><h6 class="dropdown-header">My Accounts</h6></li>
+            <li><a class="dropdown-item" href="#">Personal Information</a></li>
+            <li><a class="dropdown-item" href="#">My program</a></li>
+            <li><a class="dropdown-item" href="#">Password Manager</a></li>
+            <li><a class="dropdown-item text-danger" href="#">Logout</a></li>
+          </ul>
+        </div>
+
+
+      <div class="icons">
+        <i class="bi bi-heart" onclick="window.location.href='wishlist.html'"></i>
+        <i class="bi bi-bell" data-bs-toggle="modal" data-bs-target="#notificationModal"></i>
+      </div>
+    </div>
+  </nav>
+
+  <div class="modal fade" id="notificationModal" tabindex="-1" aria-labelledby="notificationModalLabel" aria-hidden="true">
+    <div class="modal-dialog ">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="notificationModalLabel">Program Notification Messages</h5>
+       
+        </div>
+        <div class="modal-body">
+          <p>1. New Program Available</p>
+          <p>New program Alert!</p>
+          <p>“Advanced Fitness Wellness Techniques” is now live. Start learning the latest in worldwide and user flows today.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <img src="images/AG LOAN CUSTOMER CARE NUMBER@__7586031342__8797784804__@ 2.png" alt="" style="width: 100%;height: 350px">
+  </section>
+
+   <div class="container contact-section">
+    <div class="row align-items-center">
+       <div class="col-md-2 image"><img src="images/2fa0679e-6be3-4d73-b9a1-ae61c310b39c-removebg-preview 2.png"></div>
+      
+       <div class="col-md-5 address text-center text-md-start mb-4 mb-md-0">
+        <h5>Address:</h5>
+        <p>123 Creative learn street, Roman City, TX 54321</p>
+      </div>
+
+      <div class="col-md-5 follow text-center text-md-start">
+        <i class="bi bi-people-fill fs-3 text-dark me-2"></i>
+        <h5>Follow Us</h5>
+        <p>[Instagram , Facebook]</p>
+        <div class="social-icons">
+          <i class="bi bi-google"></i>
+          <i class="bi bi-facebook"></i>
+          <i class="bi bi-instagram"></i>
+          <i class="bi bi-twitter"></i>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="row mt-4">
+      <div class="col-md-6 contact-image">
+        <img src="images/🤝🌟 Community support can be a game-changer in… (1) 1.png" alt="team meeting">
+      </div>
+    
+
+    
+      <div class="col-md-6 mt-4">
+        <p style="font-weight: bold;"><i class="bi bi-telephone-fill text-dark me-2"></i>Need help? Our trainers are here: +91-98765 43210</p>
+        <p style="font-weight:bold;">Fitness guidance, 24/7 — Call +91-98765 43210</p>
+        <p style="font-weight: bold;">Questions about memberships? Reach us at +91-98765 43210</p>
+      </div>
+  
+    </div>
+
+    
+    <div class="message">
+      <h5>We're here to help your Fitness glow!</h5>
+      <p>Have questions about our training, activities, or nutrition advice? Our team is happy to assist you.</p>
+      <p style="margin-top: 50px;font-size: 0.9rem;">Our team is always ready to assist you. Whether you're looking for course recommendations, facing technical issues, or simply want to share your thoughts - We'd love to hear from you.</p>
+    </div>
+  </div>
+
+  <footer class="footer mt-5 py-4 bg-light border-top">
+  <div class="container">
+    <div class="row align-items-start">
+
+      <div class="col-md-2 text-center mb-3">
+        <img src="images/Gympossible _ Snapchat 1.png" alt="Fitness Center Logo" class="img-fluid" style="width:120px;">
+      </div>
+
+      <div class="col-md-2 mb-3">
+        <h6 class="fw-bold">About Us</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Who We Are</a></li>
+          <li><a href="#">Our Mission</a></li>
+          <li><a href="#">How It Works</a></li>
+          <li><a href="#">Success</a></li>
+          <li><a href="#">Courses</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-2 mb-3">
+        <h6 class="fw-bold">Quick Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Browse</a></li>
+          <li><a href="#">Packages</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Support</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-2 mb-3">
+        <h6 class="fw-bold">Feature</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">HIIT</a></li>
+          <li><a href="#">Strength Yoga</a></li>
+          <li><a href="#">Cardio</a></li>
+          <li><a href="#">Cycling</a></li>
+        </ul>
+      </div>
+
+
+      <div class="col-md-4 mb-3">
+        <div class="d-flex justify-content-between align-items-start">
+          <div>
+            <h6 class="fw-bold">Contact & Social</h6>
+            <p class="mb-1">123 Saik Street, Chennai, TN</p>
+            <p class="mb-1">+91-7867980-688</p>
+            <p>Fitness@Fitnesscenter.com</p>
+          </div>
+
+          <img src="images/Gympossible _ Snapchat 2.png" alt="Dumbbells" class="img-fluid rounded-circle ms-3"
+               style="width:90px; height:90px; object-fit:cover;">
+        </div>
+
+        <div class="text-start mt-3">
+          <p class="fw-semibold mb-1">Follow Us On :</p>
+          <a href="#" class="me-2"><i class="bi bi-youtube fs-5"></i></a>
+          <a href="#" class="me-2"><i class="bi bi-google fs-5"></i></a>
+          <a href="#" class="me-2"><i class="bi bi-facebook fs-5"></i></a>
+          <a href="#"><i class="bi bi-twitter fs-5"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="text-center small text-secondary">
+      © 2025 Fitness Center. All rights reserved. <br>
+      <a href="#" class="text-decoration-none fw-semibold">Terms & Conditions</a> |
+      <a href="#" class="text-decoration-none fw-semibold">Privacy Policy</a>
+    </div>
+  </div>
+</footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
